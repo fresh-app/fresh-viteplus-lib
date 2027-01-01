@@ -195,7 +195,7 @@ importers:
   .:
     devDependencies:
       '@types/node':
-        specifier: ^26.6.5
+        specifier: ^26.6.12
         version: 26.6.12
       '@typescript/native-preview':
         specifier: 7.0.0-dev.20260707.2
